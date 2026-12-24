@@ -1,0 +1,20 @@
+{
+  "name": "cad-studio-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-assisted parametric 3D CAD studio starter (OpenRSCAD + Sculta) with visual QA and Bambu Studio / MakerWorld packaging",
+  "scripts": {
+    "doctor": "node tools/doctor.mjs",
+    "new": "node tools/new.mjs",
+    "build": "node tools/build.mjs",
+    "render": "node tools/render.mjs",
+    "pack": "node tools/pack-makerworld.mjs",
+    "gallery": "node tools/gallery.mjs",
+    "release": "node tools/release.mjs",
+    "3mf": "python3 tools/bambu-3mf.py"
+  },
+  "engines": {
+    "node": ">=18.12.0"
+  }
+}

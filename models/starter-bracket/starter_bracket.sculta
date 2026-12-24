@@ -1,0 +1,18 @@
+units("mm")
+
+# Simple support-free mechanical L-bracket grounded at Z = 0
+base = box(40, 24, 5, z0=0)
+upright = box(5, 24, 36, z0=0) | move(-17.5, 0, 0)
+
+# Mounting holes (M4 + 0.2 mm FDM clearance = 4.2 mm diameter -> r = 2.1 mm)
+base_hole = cyl(r=2.1, h=12, segs=32) | move(8, 0, 2.5)
+wall_hole = cyl(r=2.1, h=12, segs=32, axis=x) | move(-17.5, 0, 24)
+
+part = (
+    base
+    | add(upright)
+    | bevel("bottom_rim", 0.5, segs=1)
+    | cut(base_hole)
+    | cut(wall_hole)
+    | align_z0(0)
+)

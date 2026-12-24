@@ -1,0 +1,15 @@
+# Generated CAD binaries & MakerWorld release bundles (publish via GitHub Releases)
+dist/
+output/
+*.stl
+*.3mf
+*.glb
+*.gcode
+
+# Environment & local caches
+.env
+.DS_Store
+**/.DS_Store
+node_modules/
+__pycache__/
+*.pyc

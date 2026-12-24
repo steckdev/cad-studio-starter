@@ -1,0 +1,28 @@
+{
+  "slug": "starter-bracket",
+  "title": "Parametric L-Bracket (Sculta Starter Example)",
+  "summary": "Simple, support-free mechanical L-bracket with countersunk mounting holes and elephant's foot chamfer. Built with Sculta B-rep CAD.",
+  "engine": "sculta",
+  "entry": "starter_bracket.sculta",
+  "palette": "clay",
+  "colorways": ["obsidian", "frost"],
+  "heroVariant": "standard",
+  "variants": [
+    { "id": "standard", "label": "Standard (40 x 40 mm)", "params": {} }
+  ],
+  "print": {
+    "nozzle": "0.4 mm",
+    "layerHeight": "0.20 mm",
+    "walls": 4,
+    "infill": "25% gyroid",
+    "supports": false,
+    "brim": false,
+    "filament": ["PLA / PETG"]
+  },
+  "notes": "Print on its side or flat base at Z = 0 with zero supports.",
+  "makerworld": {
+    "category": "Tools & Hardware",
+    "license": "Standard Digital File License",
+    "tags": ["bracket", "mechanical", "sculta", "no-supports"]
+  }
+}

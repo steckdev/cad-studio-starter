@@ -1,0 +1,28 @@
+{
+  "slug": "starter-coaster",
+  "title": "Parametric Geometric Coaster (Starter Example)",
+  "summary": "Support-free parametric hexagonal coaster with a raised drip rim and recessed geometric rings. Built with OpenRSCAD + BOSL2.",
+  "engine": "openrscad",
+  "entry": "starter_coaster.scad",
+  "palette": "frost",
+  "colorways": ["champagne", "obsidian"],
+  "heroVariant": "standard",
+  "variants": [
+    { "id": "standard", "label": "Standard (96 mm)", "params": { "outer_diameter": 96 } }
+  ],
+  "print": {
+    "nozzle": "0.4 mm",
+    "layerHeight": "0.20 mm",
+    "walls": 3,
+    "infill": "15% gyroid",
+    "supports": false,
+    "brim": false,
+    "filament": ["PLA Matte / Silk"]
+  },
+  "notes": "Print flat at Z = 0 with zero supports. Includes a 0.5 mm 45-degree bottom chamfer.",
+  "makerworld": {
+    "category": "Home & Decor",
+    "license": "Standard Digital File License",
+    "tags": ["coaster", "parametric", "openscad", "bosl2", "no-supports"]
+  }
+}
